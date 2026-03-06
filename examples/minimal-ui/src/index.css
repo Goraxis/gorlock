@@ -1,0 +1,105 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #e8e8e8;
+  background: #111317;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #111317;
+  color: #e8e8e8;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+  background: #1a1f27;
+  border: 1px solid #2a3140;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.section {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #2a3140;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.between {
+  justify-content: space-between;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #b5bfd1;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #394255;
+  background: #0f141d;
+  color: #fff;
+}
+
+button {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #4b5a78;
+  background: #1d3a8a;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.muted {
+  color: #9aa6bd;
+}
+
+.locks {
+  display: grid;
+  gap: 12px;
+}
+
+.lockCard {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #131821;
+  border: 1px solid #2a3140;
+  display: grid;
+  gap: 6px;
+}

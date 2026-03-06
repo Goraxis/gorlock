@@ -1,0 +1,21 @@
+# Node
+node_modules/
+dist/
+*.log
+
+# Anchor / Solana
+.target/
+target/
+test-ledger/
+.anchor/
+.DS_Store
+
+# Secrets
+**/id.json
+**/.env
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/

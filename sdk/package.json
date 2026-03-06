@@ -1,0 +1,24 @@
+{
+  "name": "@gorbagana/vesting-sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Gorbagana vesting/locking Anchor program (SPL + Token-2022)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node ./scripts/copy-idl.cjs"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.1",
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.95.0",
+    "bn.js": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.2.0",
+    "typescript": "^5.5.4"
+  }
+}

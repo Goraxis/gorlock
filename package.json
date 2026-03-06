@@ -1,0 +1,15 @@
+{
+  "name": "gorbagana-vesting",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "sdk",
+    "examples/node",
+    "examples/minimal-ui"
+  ],
+  "scripts": {
+    "build": "npm run build -w @gorbagana/vesting-sdk && npm run build -w @gorbagana/vesting-examples-node && npm run build -w @gorbagana/vesting-minimal-ui",
+    "test": "npm run test -w @gorbagana/vesting-sdk",
+    "lint": "npm run lint -w @gorbagana/vesting-sdk"
+  }
+}

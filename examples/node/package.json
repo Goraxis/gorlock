@@ -1,0 +1,19 @@
+{
+  "name": "@gorbagana/vesting-examples-node",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start:create-lock": "node dist/01_create_lock.js",
+    "start:claim": "node dist/02_claim.js",
+    "start:claim-last": "node dist/03_claim_last.js"
+  },
+  "dependencies": {
+    "@gorbagana/vesting-sdk": "*",
+    "@solana/web3.js": "^1.95.0",
+    "bn.js": "^5.2.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
